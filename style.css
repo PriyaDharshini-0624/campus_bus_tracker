@@ -1,0 +1,8 @@
+body {
+  background: #f7f9fc;
+}
+
+#map {
+  height: 70vh;
+  border-radius: 12px;
+}
